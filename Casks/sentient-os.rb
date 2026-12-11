@@ -1,6 +1,6 @@
 cask "sentient-os" do
-  version "3.2.7"
-  sha256 "f58af5b07e1a9afaa6d921a4e18023656dd32c4211690e0fd54034c8ca978085"
+  version "3.2.8"
+  sha256 "10a256a8d088a82ee1b8696ea9cea1fcebcab3a91af7cca2e7d806dc75867a34"
 
   # A second version component identifies a build-only release.
   url "https://github.com/Sentient-OS-Labs/sentient-os/releases/download/#{version.csv.first}#{"-build#{version.csv.second}" if version.csv.second}/SentientOS-#{version.csv.first}.dmg"
